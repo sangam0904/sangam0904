@@ -1,35 +1,139 @@
-<h1 align="center">Hi 👋, I'm Sangam</h1>
-<h3 align="center">Code. Create. Innovate. Repeat. | Building Solutions That Matter 💻</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sangam0904&label=Profile%20views&color=0e75b6&style=flat" alt="sangam0904" /> </p>
+<div align="center">
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=sangam0904" alt="sangam0904" /></a> </p>
+# Hey there, I'm Sangam! 👋
 
-- 🔭 I’m currently working on [Solar installation management system](https://github.com/sangam0904/solar_installation.git)
+### Developer | Creative Thinker | Problem Solver
 
-- 🌱 I’m currently learning **Content creation , full stack dev and graphic designing**
+Building ideas into real-world solutions through code and creativity.
 
-- 👯 I’m looking to collaborate on [Med-Assistant AI](https://github.com/sangam0904/med-assist-mate.git)
+[![GitHub](https://img.shields.io/badge/GitHub-sangam0904-181717?style=for-the-badge&logo=github)](https://github.com/sangam0904)
 
-- 🤝 I’m looking for help with [Med-Assistant AI](https://github.com/sangam0904/med-assist-mate.git)
+</div>
 
-- 💬 Ask me about **Graphic Designing**
+---
 
-- 📫 How to reach me **sikarwarsgm123@gmail.com**
+## 🚀 About Me
 
-- ⚡ Fun fact **I'm a graphic designer learner**
+- 👩‍💻 Interested in software development and building impactful projects.
+- 🌱 Currently exploring Full Stack Development, Content Creation and Graphic Designing.
+- 🔭 Working on a **Solar Installation Management System**.
+- 🤝 Exploring **Med-Assistant AI**.
+- 🎨 Passionate about combining technology with creativity.
+- 💡 Always curious to learn, experiment and build something new.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/sangam0904--" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="sangam0904--" height="30" width="40" /></a>
-<a href="https://instagram.com/yosam.920" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="yosam.920" height="30" width="40" /></a>
+---
+
+## 🛠️ Tech Stack & Tools
+
+### Development
+<!-- Add your actual languages and frameworks here -->
+<!-- Example: Python, JavaScript, React, HTML, CSS -->
+
+### Tools & Platforms
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Odoo-714B67?style=flat-square&logo=odoo&logoColor=white" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+### Creative Interests
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sangam0904&show_icons=true&locale=en&layout=compact" alt="sangam0904" /></p>
+- Graphic Designing
+- Content Creation
+- UI/UX Exploration
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sangam0904&show_icons=true&locale=en" alt="sangam0904" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sangam0904&" alt="sangam0904" /></p>
+## 🌟 Featured Projects
+
+### ☀️ Solar Installation Management System
+
+A project developed during the **Odoo × GCET Hyderabad Hackathon 2026**, a 24-hour offline hackathon.
+
+- Built to explore solar installation management workflows.
+- Developed as a hackathon project.
+
+🔗 [View Repository](https://github.com/sangam0904/solar_installation)
+
+### 🤖 Med-Assistant AI
+
+An AI-focused project exploring technology-driven healthcare assistance.
+
+🔗 [Explore my repositories](https://github.com/sangam0904?tab=repositories)
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+### GitHub Overview
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/overview.dark.svg" />
+  <img src="./assets/overview.light.svg" width="100%" alt="GitHub overview statistics" />
+</picture>
+
+### 🔥 Contribution Streak & Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions.dark.svg" />
+  <img src="./assets/contributions.light.svg" width="100%" alt="Contribution streak and activity calendar" />
+</picture>
+
+### 📈 Contribution & Commit Trends
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/momentum.dark.svg" />
+  <img src="./assets/momentum.light.svg" width="100%" alt="Contribution trends over time" />
+</picture>
+
+### 🗓️ Contribution History
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/lifetime.dark.svg" />
+  <img src="./assets/lifetime.light.svg" width="100%" alt="Lifetime contribution history" />
+</picture>
+
+### 💻 Most Used Languages
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/languages.dark.svg" />
+  <img src="./assets/languages.light.svg" width="100%" alt="Programming language statistics" />
+</picture>
+
+### 📁 Repository Insights
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/repositories.dark.svg" />
+  <img src="./assets/repositories.light.svg" width="100%" alt="Repository activity rankings" />
+</picture>
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sangam0904)
+
+<!-- Add your LinkedIn and portfolio links here -->
+
+**Thanks for visiting my profile!**
+
+⭐ Feel free to explore my repositories and projects.
+
+</div>
+
+---
+
+<div align="center">
+
+*Code. Create. Innovate. Repeat.* 💻
+
+</div>
