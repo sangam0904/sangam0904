@@ -149,15 +149,15 @@ An AI-focused project exploring technology-driven healthcare assistance.
 
 <br/><br/>
 
+
 ### 📅 Contribution Activity & Commit Graph
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sangam0904&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+<div align="center">
 
-<br/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sangam0904&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Sangam's GitHub Contribution Activity Graph" />
 
 </div>
 
----
 
 <!-- ===================================================== -->
 <!--                    CONNECT                             -->
